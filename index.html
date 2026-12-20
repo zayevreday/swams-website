@@ -146,7 +146,8 @@ nav .btn{color:var(--black);margin-left:8px;min-height:44px;padding:8px 16px}
 .founder .rec{display:block;margin-top:48px}
 .roles{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .roles li{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:8px;padding:18px 20px;font-size:15.5px;color:var(--muted)}
-.roles b{display:block;color:var(--ink);font:700 18px var(--serif)}
+.roles b{display:block;color:var(--ink);font:700 18px var(--serif);margin-bottom:6px}
+.orgs-line{margin-top:24px;color:var(--muted);max-width:80ch}
 .roles i{display:block;font-style:normal;font-weight:600;font-size:14px;color:var(--gold-deep);margin:2px 0 8px}
 
 /* contact */
@@ -332,13 +333,14 @@ footer strong{color:#f3f1ec;display:block;font-family:Cinzel,serif;letter-spacin
       <h2>Meet the founder</h2>
       <p class="role">Isiah Jones, MPA · Founder &amp; Principal Consultant</p>
       <p class="big">Isiah Jones has spent more than 20 years building, leading and funding youth programs across New Jersey, from the front line to the director’s chair.</p>
-      <p>Isiah has run afterschool programs and summer camps, trained entire summer staffs, led a county prevention coalition, and managed grants from government agencies and foundations. Today Isiah teaches high school social studies and coordinates state testing, training staff on the protocols that keep student data accurate.</p>
+      <p>Isiah’s work spans program leadership, regional prevention, municipal recreation and public education. Across each, the throughline is the same: designing programs that serve young people well, building the systems that prove they work, and developing the people and resources that keep them going.</p>
       <p>A first-generation college graduate, Isiah knows what it takes to get there, and what it takes for the programs that help young people get there to keep running.</p>
     </div>
   </div>
   <div class="in rec">
-    <h3>Track record</h3>
+    <h3>Areas of expertise</h3>
     <ul class="roles" id="roles"></ul>
+    <p class="orgs-line">Experience spans youth development, prevention, municipal recreation and public education, including leadership roles with the Boys &amp; Girls Club, Prevention First and the City of Trenton Department of Recreation.</p>
   </div>
 </section>
 
@@ -457,17 +459,17 @@ footer strong{color:#f3f1ec;display:block;font-family:Cinzel,serif;letter-spacin
   document.getElementById('steps').innerHTML = steps.map(([h, p]) => `<li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('');
 
   const roles = [
-    ['Unit Director', 'Boys & Girls Club', 'Ran afterschool programs and summer camps for years: staffing, schedules, families and daily operations.'],
-    ['Regional Coalition Project Director', 'Prevention First, Monmouth County prevention coalition', 'Led a coalition of agencies on program implementation and prevention efforts, and managed grants from government agencies and foundations.'],
-    ['Summer Staff Trainer', 'City of Trenton Department of Recreation', 'Trained all summer camp staff and booked bands and entertainment for the summer program.'],
-    ['Summer Coordinator', 'Summer Bridge', 'Trained staff, led staff meetings and tracked student data across the program.'],
-    ['Teacher & Testing Coordinator', 'New Jersey public high school', 'Teaches World History, AP World History and U.S. History, and trains staff on state testing protocols.'],
-    ['Program Builder & Fundraiser', 'Community youth and scholarship work', 'Built a grades 3 to 6 life skills program for volunteers to run, and plans fundraising events for scholarships.']
+    ['Program development & implementation', 'Designing youth and community programs from concept to daily operation, and making them work at scale.'],
+    ['Resource development', 'Securing and stewarding funding from government agencies, foundations and community partners.'],
+    ['Data systems & outcomes', 'Building the tracking and reporting that turn daily activity into evidence funders and boards trust.'],
+    ['Organizational leadership', 'Leading staff, volunteers and multi-agency coalitions toward shared goals.'],
+    ['Staff development', 'Preparing teams to deliver with consistency, from seasonal staff to seasoned professionals.'],
+    ['Strategic partnerships & events', 'Convening partners, sponsors and communities around programs and causes that matter.']
   ];
-  document.getElementById('roles').innerHTML = roles.map(([r, o, d]) => `<li><b>${esc(r)}</b><i>${esc(o)}</i>${esc(d)}</li>`).join('');
+  document.getElementById('roles').innerHTML = roles.map(([r, d]) => `<li><b>${esc(r)}</b>${esc(d)}</li>`).join('');
 
   const tl = [
-    ['2004 to today', 'Youth work from the front line to the director’s chair: Boys & Girls Club, Prevention First, Trenton Recreation, Summer Bridge and the classroom.'],
+    ['2004 to today', 'Two decades leading youth development, prevention and recreation programs, and teaching in New Jersey public schools.'],
     ['2017', 'Writes the first SWAMS plan as a Master of Public Administration student: Smart to Wise, a mentoring service for first-generation students.'],
     ['2019', 'The Smart II Wise identity is designed: the golden tree and the Nyansapo wisdom knot.'],
     ['2027', 'Smart II Wise opens as a consulting practice for community organizations.']
