@@ -10,7 +10,7 @@ Built the same way as zelalphas.org: plain HTML and CSS, no build step, publishe
 index.html                 One-page site: hero, who we serve, services, how it works, work, story, founder, contact
 assets/swams-wordmark*.png Original 2019 wordmark (dark and light versions)
 assets/swams-tree.png      Golden tree with the Nyansapo wisdom knot
-assets/founder-*.webp      Web copies of approved headshots (originals stay in Google Drive)
+assets/founder-portrait.webp Web copy of the approved headshot (Meet the founder only) (originals stay in Google Drive)
 robots.txt, .nojekyll      Search engines; tells Pages to serve files as-is
 ```
 
