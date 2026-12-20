@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Smart II Wise consulting</title>
-<meta name="claude:search" content="A one-page website for a small New Jersey consulting practice that builds databases, curriculum, tutoring programs, websites and special events for nonprofits, churches, charter schools, towns and recreation centers. Visitors read the services, how an engagement works, the founder's story and how to start a conversation. It uses a gold, black and ivory palette with a golden tree logo and founder portraits, like a boutique consulting agency site.">
+<meta name="claude:search" content="A one-page website for a small New Jersey consulting practice that builds databases, curriculum, tutoring programs, websites and special events for nonprofits, churches, charter schools, towns and recreation centers. Visitors read the services, how an engagement works, the founder's story and how to start a conversation. It uses a gold, black and ivory palette led by a golden tree logo tied in the Nyansapo wisdom knot, with one founder portrait, like a boutique consulting agency site.">
 <meta name="description" content="Smart II Wise Advisement & Mentoring Services (SWAMS) builds the databases, curriculum, tutoring programs, websites and events that nonprofits, churches, charter schools, towns and recreation centers need to run well.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,16 +57,17 @@ nav .btn{color:var(--black);margin-left:8px;min-height:44px;padding:8px 16px}
 @media (max-width:900px){nav a:not(.btn){display:none}}
 
 /* hero */
-.hero{background:#d4a037;color:var(--black);padding:0 max(5vw,16px)}
-.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:end;gap:32px}
+.hero{background:#f7f4ed;color:#141414;padding:0 max(5vw,16px)}
+.hero .lead{font-family:Cinzel,serif;font-weight:700;font-size:15px;color:#8a5a00;margin-bottom:14px}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:32px}
 .hero .copy{padding-block:clamp(48px,8vw,110px)}
 .hero h1{max-width:19ch}
 .hero p{font-size:clamp(17px,1.7vw,20px);max-width:52ch}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .hero .note{margin-top:28px;font-size:14px;font-weight:600}
-.hero figure{margin:0;align-self:end}
-.hero figure img{width:100%;max-height:640px;object-fit:cover;object-position:top;-webkit-mask-image:linear-gradient(to right,transparent,#000 14%,#000 88%,transparent),linear-gradient(to bottom,transparent,#000 12%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 14%,#000 88%,transparent),linear-gradient(to bottom,transparent,#000 12%);mask-composite:intersect}
-@media (max-width:760px){.hero .in{grid-template-columns:1fr}.hero figure img{max-height:420px;width:min(100%,420px);margin:0 auto}.hero .copy{padding-bottom:8px}}
+.hero figure{margin:0}
+.hero figure img{width:100%;max-width:560px;margin:0 auto}
+@media (max-width:760px){.hero .in{grid-template-columns:1fr}.hero figure img{width:min(100%,320px)}.hero figure{padding-bottom:40px}.hero .copy{padding-bottom:8px}}
 
 /* who */
 .who h2{max-width:20ch}
@@ -141,8 +142,12 @@ nav .btn{color:var(--black);margin-left:8px;min-height:44px;padding:8px 16px}
 @media (max-width:860px){.founder .in{grid-template-columns:1fr}}
 .founder img{border-radius:10px;width:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:40% 20%}
 .founder .role{font-weight:600;color:var(--gold-deep);margin-bottom:18px}
-.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;padding:0;list-style:none}
-.creds li{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 14px;font-size:14px}
+.founder .big{font:600 clamp(20px,2vw,24px)/1.35 var(--serif)}
+.founder .rec{display:block;margin-top:48px}
+.roles{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.roles li{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:8px;padding:18px 20px;font-size:15.5px;color:var(--muted)}
+.roles b{display:block;color:var(--ink);font:700 18px var(--serif)}
+.roles i{display:block;font-style:normal;font-weight:600;font-size:14px;color:var(--gold-deep);margin:2px 0 8px}
 
 /* contact */
 .contact{background:#d4a037;color:var(--black)}
@@ -168,6 +173,16 @@ footer strong{color:#f3f1ec;display:block;font-family:Cinzel,serif;letter-spacin
 .cycle li:first-child{border-radius:8px 0 0 8px}.cycle li:last-child{border-radius:0 8px 8px 0;background:var(--gold);color:var(--black)}
 .cycle b{display:block;font:700 18px var(--serif);margin-bottom:4px}
 @media (max-width:760px){.cycle li{border-radius:8px!important}}
+/* knot */
+.knotband{background:#141414;color:#f3f1ec}
+.knotband .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media (max-width:860px){.knotband .in{grid-template-columns:1fr}}
+.knotband h2{max-width:22ch}
+.knotband p{color:#cfc9bd}
+.knotband .pv{font-family:Cinzel,serif;font-weight:700;color:#e5ac32;margin-bottom:24px}
+.vals{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.vals li{background:#1f1e1b;padding:18px 20px;color:#cfc9bd;font-size:15.5px}
+.vals b{display:block;color:#e5ac32;font:700 20px var(--serif);margin-bottom:2px}
 </style>
 </head>
 <body>
@@ -181,10 +196,10 @@ footer strong{color:#f3f1ec;display:block;font-family:Cinzel,serif;letter-spacin
       <img class="lt" src="assets/swams-wordmark-light.png" alt="" width="152" height="42">
     </a>
     <nav aria-label="Main">
+      <a href="#knot">The wisdom knot</a>
       <a href="#who">Who we serve</a>
       <a href="#programs">Programs</a>
       <a href="#services">Services</a>
-      <a href="#how">How it works</a>
       <a href="#work">Work</a>
       <a href="#story">Our story</a>
       <a href="#founder">Founder</a>
@@ -197,6 +212,7 @@ footer strong{color:#f3f1ec;display:block;font-family:Cinzel,serif;letter-spacin
 <section class="hero">
   <div class="in">
     <div class="copy">
+      <p class="lead">Rooted in Wisdom. Built on Experience.</p>
       <h1>Youth programs that work, and the systems to prove it.</h1>
       <p>Smart II Wise brings ready-to-run life skills, financial literacy, social emotional learning, literacy and resistance skills programs to recreation departments, nonprofits, churches and schools, with attendance, behavior and results tracked from day one.</p>
       <div class="ctas">
@@ -206,8 +222,25 @@ footer strong{color:#f3f1ec;display:block;font-family:Cinzel,serif;letter-spacin
       <p class="note">Now scheduling 2027 projects · Serving Mercer and Monmouth counties, NJ, and remote</p>
     </div>
     <figure>
-      <img src="assets/founder-hero.webp" alt="Isiah Jones, founder of Smart II Wise, smiling in front of a gold wall" width="900" height="1083">
+      <img src="assets/swams-tree.png" alt="The Smart II Wise golden tree, its trunk tied in the Nyansapo wisdom knot" width="576" height="576">
     </figure>
+  </div>
+</section>
+
+<section class="band knotband" id="knot">
+  <div class="in">
+    <div>
+      <h2>“Smart people learn from their mistakes. Wise people learn from the mistakes of others.”</h2>
+      <p class="pv">The founding philosophy of Smart II Wise</p>
+      <p>That belief has guided SWAMS since 2017, and it is why our logo grows from the Nyansapo (nyahn-sah-poh), the West African wisdom knot. This Adinkra symbol of the Akan people of Ghana and Côte d’Ivoire stands for wisdom, ingenuity, intelligence and patience. Its proverb, <em>Nyansapo wosane no badwenma</em>, says “only the wise can untie the wisdom knot.”</p>
+      <p>The wise person unties the knot by drawing on broad knowledge and experience, and the broadest experience includes other people’s. That is the promise of Smart II Wise. We bring years of lessons from classrooms, summer programs and community events, so your organization doesn’t have to make the same mistakes to get the same results.</p>
+    </div>
+    <ul class="vals">
+      <li><b>Wisdom</b>Knowing what will actually work for your people, not just what sounds good.</li>
+      <li><b>Ingenuity</b>Practical systems built from the tools you already have.</li>
+      <li><b>Intelligence</b>Pre-tests, post-tests and tracking that show what changed.</li>
+      <li><b>Patience</b>Training your team until the work runs without us.</li>
+    </ul>
   </div>
 </section>
 
@@ -286,12 +319,7 @@ footer strong{color:#f3f1ec;display:block;font-family:Cinzel,serif;letter-spacin
   <div class="in">
     <div>
       <h2>A decade in the making</h2>
-      <blockquote class="quote">“Smart people learn from their mistakes. Wise people learn from the mistakes of others.”<cite>The founding philosophy of Smart II Wise</cite></blockquote>
-      <p>SWAMS began in 2017 as a plan for a mentoring service for first-generation students. Ten years of teaching, running youth programs and planning community events showed the founder where the bigger gap was: the organizations serving those students rarely have the systems to do it well. Smart II Wise exists to close that gap.</p>
-      <div class="knot">
-        <img src="assets/swams-tree.png" alt="The Smart II Wise logo: a golden tree whose trunk forms the Nyansapo wisdom knot" width="576" height="576" loading="lazy">
-        <p>The tree's trunk is the Nyansapo, the Akan wisdom knot, a symbol of wisdom, ingenuity and patience. Roots first, then growth.</p>
-      </div>
+      <p>SWAMS began in 2017 as a plan for a mentoring service for first-generation students. Years of running youth programs, leading a prevention coalition, training summer staffs and teaching showed the founder where the bigger gap was: the organizations serving those students rarely have the systems to do it well. Smart II Wise exists to close that gap.</p>
     </div>
     <ol class="tl" id="tl"></ol>
   </div>
@@ -303,16 +331,14 @@ footer strong{color:#f3f1ec;display:block;font-family:Cinzel,serif;letter-spacin
     <div>
       <h2>Meet the founder</h2>
       <p class="role">Isiah Jones, MPA · Founder &amp; Principal Consultant</p>
-      <p>Isiah is a New Jersey high school social studies teacher and school testing coordinator. Outside the classroom, Isiah runs a youth life skills program for grades 3 to 6 and plans fundraising events that raise money for scholarships.</p>
-      <p>Isiah is a first-generation college graduate who finished a degree the long way, and has worked with young people since 2004. That experience shapes how SWAMS works: build for the people who will actually use it, write it down so it lasts, and train the next person.</p>
-      <ul class="creds">
-        <li>Master of Public Administration</li>
-        <li>Classroom teacher</li>
-        <li>School testing coordinator</li>
-        <li>Youth program director</li>
-        <li>Fundraising event planner</li>
-      </ul>
+      <p class="big">Isiah Jones has spent more than 20 years building, leading and funding youth programs across New Jersey, from the front line to the director’s chair.</p>
+      <p>Isiah has run afterschool programs and summer camps, trained entire summer staffs, led a county prevention coalition, and managed grants from government agencies and foundations. Today Isiah teaches high school social studies and coordinates state testing, training staff on the protocols that keep student data accurate.</p>
+      <p>A first-generation college graduate, Isiah knows what it takes to get there, and what it takes for the programs that help young people get there to keep running.</p>
     </div>
+  </div>
+  <div class="in rec">
+    <h3>Track record</h3>
+    <ul class="roles" id="roles"></ul>
   </div>
 </section>
 
@@ -430,11 +456,20 @@ footer strong{color:#f3f1ec;display:block;font-family:Cinzel,serif;letter-spacin
   ];
   document.getElementById('steps').innerHTML = steps.map(([h, p]) => `<li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('');
 
+  const roles = [
+    ['Unit Director', 'Boys & Girls Club', 'Ran afterschool programs and summer camps for years: staffing, schedules, families and daily operations.'],
+    ['Regional Coalition Project Director', 'Prevention First, Monmouth County prevention coalition', 'Led a coalition of agencies on program implementation and prevention efforts, and managed grants from government agencies and foundations.'],
+    ['Summer Staff Trainer', 'City of Trenton Department of Recreation', 'Trained all summer camp staff and booked bands and entertainment for the summer program.'],
+    ['Summer Coordinator', 'Summer Bridge', 'Trained staff, led staff meetings and tracked student data across the program.'],
+    ['Teacher & Testing Coordinator', 'New Jersey public high school', 'Teaches World History, AP World History and U.S. History, and trains staff on state testing protocols.'],
+    ['Program Builder & Fundraiser', 'Community youth and scholarship work', 'Built a grades 3 to 6 life skills program for volunteers to run, and plans fundraising events for scholarships.']
+  ];
+  document.getElementById('roles').innerHTML = roles.map(([r, o, d]) => `<li><b>${esc(r)}</b><i>${esc(o)}</i>${esc(d)}</li>`).join('');
+
   const tl = [
-    ['2004', 'Starts working with young people: mentoring, campus visits and scholarship applications.'],
+    ['2004 to today', 'Youth work from the front line to the director’s chair: Boys & Girls Club, Prevention First, Trenton Recreation, Summer Bridge and the classroom.'],
     ['2017', 'Writes the first SWAMS plan as a Master of Public Administration student: Smart to Wise, a mentoring service for first-generation students.'],
     ['2019', 'The Smart II Wise identity is designed: the golden tree and the Nyansapo wisdom knot.'],
-    ['2017 to 2026', 'Teaching, testing coordination, youth programs and fundraising events. The skills SWAMS now offers, practiced for real.'],
     ['2027', 'Smart II Wise opens as a consulting practice for community organizations.']
   ];
   document.getElementById('tl').innerHTML = tl.map(([y, p], i) => `<li${i === tl.length - 1 ? ' class="now"' : ''}><b>${esc(y)}</b><p>${esc(p)}</p></li>`).join('');
